@@ -1,0 +1,134 @@
+﻿ASDITECH CROSBY 1.0.0
+Endnutzer-Lizenzvereinbarung (EULA) – Deutsch
+Fassung 1.0 | 17. Dezember 2026
+
+1. Lizenzgeber und Geltungsbereich
+AsDiTech, Dieter Buchmann, Schloß Str. 24, 72160 Horb am Neckar,
+Deutschland. Kontakt: contact@chatai2026.com.
+Diese Vereinbarung regelt die Nutzung der proprietären Bestandteile von
+AsDiTech Crosby einschließlich zugehöriger Binärdateien, Schnittstellen
+und Produktdokumentation (nachfolgend „Software“). Drittanbieterbestandteile
+unterliegen ihren jeweiligen eigenen Lizenzbedingungen (Abschnitt 8).
+Durch ausdrückliche Annahme dieser Bedingungen wird die Lizenz vereinbart.
+Wer die Bedingungen nicht akzeptiert, erhält keine vertragliche Lizenz
+für die proprietären Bestandteile. Gesetzliche Nutzungsrechte bleiben unberührt.
+
+2. Kostenlose private Nutzung
+AsDiTech räumt natürlichen Personen ein einfaches, zeitlich unbefristetes,
+nicht ausschließliches und grundsätzlich nicht unterlizenzierbares Recht
+ein, die bereitgestellte Version der Software für eigene private und
+nichtkommerzielle Zwecke zu installieren und zu nutzen. Dies umfasst die
+Nutzung auf eigenen oder rechtmäßig kontrollierten Geräten, private
+Experimente, persönliches Lernen und nichtkommerzielle Benchmarks.
+Eine gewerbliche oder berufliche Nutzung ist hiervon nicht umfasst.
+Die private Lizenz ist unentgeltlich; eine künstliche Drosselung der
+Inferenzgeschwindigkeit allein aufgrund dieser Lizenz ist nicht vorgesehen.
+Technische, hardware- und modellbedingte Grenzen bleiben bestehen.
+Die Lizenz für diese Version wird nicht allein durch eine spätere Änderung
+des Lizenzmodells kostenpflichtig. Ansprüche auf künftige Versionen werden
+hierdurch nicht begründet; zwingende gesetzliche Ansprüche bleiben unberührt.
+
+3. Kommerzielle Nutzung und Organisationen
+Jede Nutzung der proprietären Software für geschäftliche, berufliche oder
+unternehmensinterne Zwecke, insbesondere zur Erbringung von Leistungen,
+für Kundenprojekte, im produktiven Unternehmensbetrieb oder als Bestandteil
+eines entgeltlichen Angebots, erfordert vorab eine gesonderte kommerzielle
+Lizenzvereinbarung mit AsDiTech. Dies gilt auch für Selbstständige und für
+die unentgeltliche interne Verwendung in Unternehmen. Der kostenlose
+Download stellt keine kommerzielle Lizenz dar. Die Nutzung im Auftrag einer
+Organisation ist nicht von der persönlichen Privatlizenz gedeckt; für
+nichtkommerzielle Organisationen können gesonderte Rechte vereinbart werden.
+Umfang, Laufzeit, Vergütung, Installationsumfang und Support ergeben sich
+bei kommerzieller Nutzung ausschließlich aus der jeweiligen Vereinbarung.
+
+4. Integration, OEM und Weitergabe
+Die Nutzung der dokumentierten Schnittstellen ist im Umfang der jeweiligen
+Lizenz zulässig. Die kommerzielle Einbettung in eigene Produkte, OEM-Bündelung,
+Bereitstellung als Dienst für Dritte, Weiterlizenzierung und kommerzielle
+Weiterverteilung der proprietären Software bedürfen einer ausdrücklichen
+Vereinbarung. Die öffentliche Weiterverteilung der proprietären Software
+oder veränderter Pakete ist ohne vorherige Zustimmung nicht gestattet,
+soweit nicht gesetzlich erlaubt. Auf die offiziellen Downloadquellen darf
+verwiesen werden. Gesetzliche Weitergaberechte, insbesondere eine etwaige
+Erschöpfung des Verbreitungsrechts, bleiben unberührt.
+
+5. Schutzrechte und zulässige Nutzung
+Die Rechte an den proprietären Bestandteilen verbleiben bei AsDiTech bzw.
+den jeweiligen Rechteinhabern. Diese Vereinbarung überträgt keine Eigentums-
+oder Urheberrechte am Quellcode, an Marken oder an der Software selbst.
+Nicht gestattet sind insbesondere unbefugte Vervielfältigung, Veränderung,
+Dekompilierung, Umgehung rechtmäßig eingesetzter Lizenzschutzmaßnahmen und
+Entfernung von Urheberrechts- oder Lizenzhinweisen, soweit keine gesetzliche
+Erlaubnis oder gesonderte Zustimmung vorliegt. Die Rechte nach §§ 69d und
+69e UrhG, insbesondere zulässige Sicherungskopien, Untersuchung der Funktion
+und Dekompilierung zur Interoperabilität, bleiben unberührt. Die Software
+darf nicht zur Verletzung geltenden Rechts oder von Rechten Dritter genutzt
+werden.
+
+6. Modelle, Eingaben und Ergebnisse
+KI-Modelle, Gewichte, Tokenizer, Datensätze und externe Dienste können eigenen
+Bedingungen unterliegen. Eine Crosby-Lizenz gewährt keine Rechte daran.
+Der Nutzer muss über die für seine Eingaben und die Verwendung der Modelle
+und Ergebnisse erforderlichen Rechte verfügen. AsDiTech beansprucht allein
+aufgrund dieser EULA keine Rechte an Nutzereingaben oder generierten Inhalten.
+Die kommerzielle Nutzung der Software richtet sich dennoch nach Abschnitt 3.
+Generierte Ergebnisse können unvollständig, fehlerhaft oder rechtsverletzend
+sein. Sie sind vor einer Verwendung entsprechend dem Einsatzrisiko zu prüfen.
+Es wird keine Garantie für Urheberrechtsschutz oder Rechtefreiheit der
+Ergebnisse übernommen.
+
+7. Betrieb, Updates, Datenschutz und Sicherheit
+Die Software stellt lokale Inferenzfunktionen bereit. Leistungsfähigkeit
+und Kompatibilität hängen unter anderem von Hardware, Modell, Treibern,
+Konfiguration und Anwendung ab. Die bereitgestellte Produktdokumentation
+beschreibt unterstützte Schnittstellen und deren Parameter. Externe Dienste,
+Downloads und freiwillige Freigaben können gesonderte Bedingungen und
+Datenschutzinformationen erfordern. Die EULA ersetzt keine erforderliche
+Datenschutzinformation und stellt keine Einwilligung in Telemetrie dar.
+Bei Netzwerkfreigabe sind geeignete Zugangskontrollen zu verwenden.
+Ein bestimmter Supportumfang oder zukünftige Funktionsupdates sind nicht
+zugesagt, sofern nicht vereinbart oder gesetzlich geschuldet. Gesetzliche
+Ansprüche auf erforderliche Updates, Mängelrechte und Verbraucherschutz
+bleiben ausdrücklich unberührt.
+
+8. Drittanbieterbestandteile
+Die jeweils beigefügten Lizenztexte und Urheberrechtshinweise für
+Drittanbieterbestandteile gelten eigenständig. Diese EULA beschränkt keine
+Rechte, die diese Lizenzen oder zwingendes Recht gewähren, und erweitert
+auch keine Rechte an Drittanbieterbestandteilen. Bei einem Widerspruch
+geht für den betroffenen Drittanbieterbestandteil dessen Lizenz vor.
+Insbesondere unterliegen llama.cpp/ggml, Strata, cpp-httplib, nlohmann/json
+und NVIDIA-/Microsoft-Komponenten ihren jeweiligen Bedingungen. Siehe die
+beigefügten Lizenztexte und THIRD-PARTY-NOTICES.txt.
+
+9. Gewährleistung und Haftung
+Es gelten die gesetzlichen Vorschriften zur Gewährleistung und Haftung,
+soweit nicht in einer gesonderten wirksamen Vereinbarung etwas anderes
+bestimmt ist. Eine bestimmte Inferenzgeschwindigkeit, Kompatibilität mit
+jedem Modell oder Fehlerfreiheit von KI-Ausgaben wird nicht garantiert.
+Zwingende Ansprüche, insbesondere bei Vorsatz, grober Fahrlässigkeit,
+Verletzung von Leben, Körper oder Gesundheit, arglistigem Verschweigen,
+übernommener Garantie oder nach dem Produkthaftungsrecht, werden nicht
+beschränkt. Gesetzliche Verbraucherrechte bleiben unberührt.
+
+10. Beendigung
+Der Nutzer kann die Nutzung jederzeit einstellen. Bei einer wesentlichen
+Verletzung dieser Lizenz kann AsDiTech die vertragliche Lizenz nach Maßgabe
+des geltenden Rechts beenden, gegebenenfalls nach Abmahnung und angemessener
+Frist zur Abhilfe. Nach wirksamer Beendigung sind die nicht mehr erlaubten
+Nutzungshandlungen einzustellen und entsprechende Kopien zu entfernen,
+soweit keine gesetzlichen Aufbewahrungs- oder Nutzungsrechte entgegenstehen.
+Unabhängige Rechte an Drittanbieterbestandteilen bleiben bestehen.
+
+11. Anwendbares Recht und Schlussbestimmungen
+Es gilt deutsches Recht. Bei Verbrauchern gilt diese Rechtswahl nur, soweit
+sie den zwingenden Schutz des Rechts ihres gewöhnlichen Aufenthalts nicht
+entzieht. Es gelten die gesetzlichen Gerichtsstandsregelungen. Individuelle
+wirksame Vereinbarungen haben Vorrang. Unwirksame Bestimmungen werden durch
+die einschlägigen gesetzlichen Regelungen ersetzt; die übrigen Bestimmungen
+bleiben im gesetzlich zulässigen Umfang wirksam. Die deutsche und englische
+Fassung sollen inhaltlich übereinstimmen. Zwingende gesetzliche Auslegungs-
+und Verbraucherschutzregeln bleiben unberührt.
+
+© 2026 AsDiTech – Dieter Buchmann. Alle Rechte an den proprietären
+AsDiTech-Bestandteilen vorbehalten.

@@ -1,0 +1,23 @@
+﻿ASDITECH CROSBY 1.0.0 | THIRD-PARTY NOTICES
+
+DE: Die folgenden Originaltexte sind Teil der R5-Distributionsstruktur.
+Dieser Index ersetzt keinen Original-Lizenztext. Für Drittanbieter gelten
+deren eigene Bedingungen; die proprietäre Crosby-Lizenz beschränkt sie nicht.
+EN: The following original texts are part of the R5 distribution structure.
+This index does not replace any original license. Third-party components
+are governed by their own terms, not restricted by Crosby's proprietary license.
+
+Component / Bestandteil                    License or notice / Lizenzdatei
+llama.cpp / ggml                           llama.cpp-LICENSE.txt
+Strata                                     strata-LICENSE.txt
+cpp-httplib                                cpp-httplib-LICENSE.txt
+nlohmann/json                              nlohmann-json-LICENSE.txt
+Strata bundled static components          strata-static-components.txt
+NVIDIA CUDA / cuBLAS                       CUDA-EULA.txt
+NVIDIA CUDA runtime notices                nvidia-cuda-runtime-notices.txt
+Microsoft VC runtime notices               microsoft-vc-runtime-notices.txt
+
+DE: Die Lizenzbedingungen separat bezogener Modelle, Treiber und Dienste
+sind zusätzlich zu beachten. Die jeweiligen Originaltexte sind maßgeblich.
+EN: Separately obtained models, drivers and services are subject to their
+own terms. The applicable original license texts are authoritative.

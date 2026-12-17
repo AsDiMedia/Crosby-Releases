@@ -1,0 +1,123 @@
+﻿ASDITECH CROSBY 1.0.0
+End User License Agreement (EULA) – English
+Version 1.0 | 17 December 2026
+
+1. Licensor and scope
+AsDiTech, Dieter Buchmann, Schloß Str. 24, 72160 Horb am Neckar,
+Germany. Contact: contact@chatai2026.com.
+This agreement governs the use of the proprietary components of AsDiTech
+Crosby, including associated binaries, interfaces and product documentation
+(the “Software”). Third-party components are governed by their own license
+terms (Section 8). The license is agreed upon express acceptance of these
+terms. Anyone who does not accept these terms receives no contractual
+license for the proprietary components. Statutory usage rights remain unaffected.
+
+2. Free private use
+AsDiTech grants natural persons a non-exclusive, perpetual and generally
+non-sublicensable right to install and use the supplied version of the
+Software for their own private, non-commercial purposes. This includes use
+on devices they own or lawfully control, private experiments, personal
+learning and non-commercial benchmarking. Business or professional use is
+not covered. The private license is free of charge; no artificial inference
+speed throttling solely on account of this license is intended. Technical,
+hardware and model limitations continue to apply. The license for this
+version does not become subject to a fee merely because of a subsequent
+change to the licensing model. This does not create an entitlement to future
+versions; mandatory statutory rights remain unaffected.
+
+3. Commercial use and organizations
+Any use of the proprietary Software for business, professional or internal
+corporate purposes, including provision of services, customer projects,
+production business operations or incorporation into a paid offering,
+requires a separate commercial license agreement with AsDiTech in advance.
+This also applies to self-employed persons and unpaid internal use by
+businesses. A free download does not constitute a commercial license.
+Use on behalf of an organization is not covered by the personal private
+license; separate rights may be agreed for non-commercial organizations.
+For commercial use, scope, term, fees, deployment rights and support are
+determined exclusively by the applicable agreement.
+
+4. Integration, OEM and distribution
+Use of documented interfaces is permitted within the scope of the applicable
+license. Commercial embedding in other products, OEM bundling, provision as
+a service to third parties, sublicensing and commercial redistribution of
+the proprietary Software require an express agreement. Public redistribution
+of the proprietary Software or modified packages without prior consent is
+not permitted except where authorized by law. Links to official download
+sources may be shared. Statutory transfer rights, including any applicable
+exhaustion of distribution rights, remain unaffected.
+
+5. Intellectual property and permitted use
+Rights in the proprietary components remain with AsDiTech or the respective
+rights holders. This agreement does not transfer ownership or copyright in
+the source code, trademarks or the Software itself. Unauthorized copying,
+modification, decompilation, circumvention of lawfully applied license
+protection measures and removal of copyright or license notices are not
+permitted unless authorized by law or separately approved. Rights under
+Sections 69d and 69e of the German Copyright Act (UrhG), including permitted
+backup copies, observation of program functionality and decompilation for
+interoperability, remain unaffected. The Software must not be used in
+violation of applicable law or third-party rights.
+
+6. Models, inputs and outputs
+AI models, weights, tokenizers, datasets and external services may be subject
+to separate terms. A Crosby license grants no rights to those items. Users
+must have the necessary rights to their inputs and to their use of models
+and outputs. AsDiTech claims no rights in user inputs or generated content
+solely by virtue of this EULA. Commercial use of the Software nevertheless
+remains governed by Section 3. Generated outputs may be incomplete,
+incorrect or infringe third-party rights. They must be reviewed before use
+according to the risks of the intended application. No guarantee of copyright
+protection or non-infringement of outputs is given.
+
+7. Operation, updates, privacy and security
+The Software provides local inference functionality. Performance and
+compatibility depend, among other things, on hardware, models, drivers,
+configuration and the application. The supplied product documentation
+describes supported interfaces and their parameters. External services,
+downloads and voluntary sharing may require separate terms and privacy
+information. This EULA does not replace required privacy information and
+does not constitute consent to telemetry. Appropriate access controls must
+be used when exposing the Software over a network. No specific support
+scope or future feature updates are promised unless agreed or required by
+law. Statutory rights to required updates, remedies for defects and consumer
+protection expressly remain unaffected.
+
+8. Third-party components
+The accompanying licenses and copyright notices for third-party components
+apply independently. This EULA neither limits rights granted under those
+licenses or mandatory law nor expands rights in third-party components.
+In the event of conflict, the applicable third-party license takes precedence
+for that component. In particular, llama.cpp/ggml, Strata, cpp-httplib,
+nlohmann/json and NVIDIA/Microsoft components are subject to their own terms.
+See the accompanying license texts and THIRD-PARTY-NOTICES.txt.
+
+9. Warranty and liability
+Statutory warranty and liability provisions apply unless otherwise specified
+in a separate valid agreement. No particular inference speed, compatibility
+with every model or error-free AI output is guaranteed. Mandatory claims,
+including those arising from intentional misconduct, gross negligence,
+injury to life, body or health, fraudulent concealment, an assumed guarantee
+or product liability law, are not limited. Statutory consumer rights remain
+unaffected.
+
+10. Termination
+Users may cease use at any time. In the event of a material breach of this
+license, AsDiTech may terminate the contractual license in accordance with
+applicable law, following notice and a reasonable opportunity to remedy
+where required. Upon effective termination, unauthorized use must cease and
+relevant copies must be removed, except where statutory retention or use
+rights apply. Independent rights to third-party components survive.
+
+11. Governing law and final provisions
+German law applies. For consumers, this choice of law applies only to the
+extent that it does not deprive them of mandatory protection under the law
+of their habitual residence. Statutory jurisdiction rules apply. Valid
+individual agreements take precedence. Invalid provisions are replaced by
+the applicable statutory rules; the remaining provisions continue to apply
+to the extent permitted by law. The German and English versions are intended
+to have the same meaning. Mandatory statutory interpretation and consumer
+protection rules remain unaffected.
+
+© 2026 AsDiTech – Dieter Buchmann. All rights reserved in the proprietary
+AsDiTech components.

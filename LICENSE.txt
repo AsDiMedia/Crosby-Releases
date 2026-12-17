@@ -1,0 +1,24 @@
+﻿ASDITECH CROSBY 1.0.0 | PRODUCT LICENSE / PRODUKTLIZENZ
+Version 1.0 – 2026-12-17
+
+DEUTSCH
+Die proprietären Bestandteile von AsDiTech Crosby sind keine Open-Source-
+Software. Private, persönliche und nichtkommerzielle Nutzung ist gemäß der
+Endnutzer-Lizenzvereinbarung kostenlos. Geschäftliche, berufliche und
+unternehmensinterne Nutzung sowie kommerzielle Integration und OEM-Nutzung
+bedürfen einer gesonderten Lizenz. Maßgeblich sind die vollständigen
+Bedingungen in licenses/EULA.de.txt und licenses/EULA.en.txt.
+Drittanbieterbestandteile unterliegen ihren eigenen Lizenzen; deren Rechte
+werden durch die Crosby-Produktlizenz nicht eingeschränkt.
+
+ENGLISH
+The proprietary components of AsDiTech Crosby are not open-source software.
+Private, personal, non-commercial use is free under the End User License
+Agreement. Business, professional and internal corporate use, commercial
+integration and OEM use require a separate license. The full terms are set
+out in licenses/EULA.en.txt and licenses/EULA.de.txt.
+Third-party components are governed by their own licenses; rights under
+those licenses are not restricted by the Crosby product license.
+
+© 2026 AsDiTech – Dieter Buchmann
+Licensing / Lizenzierung: contact@chatai2026.com
